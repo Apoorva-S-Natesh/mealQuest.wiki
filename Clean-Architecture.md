@@ -22,6 +22,9 @@ flowchart TD
     B --> C[Application Business Rules<br/>Use Cases]
     C --> D[Enterprise Business Rules<br/>Entities]
 ```
+
+![Clean architecture](https://res.cloudinary.com/jerrick/image/upload/v1706623537/65b90231280314001d8f99be.png)
+
 ---
 
 ## The Layers in Detail
